@@ -1,0 +1,6 @@
+[
+  "tests/test_guardrails.py::test_blank_is_insufficient",
+  "tests/test_guardrails.py::test_unofficial_yes_is_rejected",
+  "tests/test_importer.py::test_blank_versions_preserved",
+  "tests/test_importer.py::test_exact_workbook_and_inventory"
+]
